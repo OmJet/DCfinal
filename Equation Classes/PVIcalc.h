@@ -1,11 +1,11 @@
 #pragma once
 
-class VandIcalc {
+class PVIcalculator {
     public:
-        VandIcalc();
+        PVIcalculator();
         double getCurrent(double V, double I);
         double getVoltage(double Zg);
-        double getPower(double t);
+        double getPower();
     
     private:
         double Iarc = 0.0;

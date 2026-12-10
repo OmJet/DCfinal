@@ -13,13 +13,15 @@ int main() {
     double Ex;  // Cal per cm^2 (open air)
     double E1;  // Cal per cm^2 (enclosed)
 */
-    VandIcalc test;
+    PVIcalculator test;
     double V; 
     double I;
     double Zg;
-    cin >> V >> I >> Zg;
+    double t;
+    cin >> V >> I >> Zg >> t;
     cout << "Current: " << test.getCurrent(V, I) << endl;
     cout << "Voltage: " << test.getVoltage(Zg) << endl;
+    cout << "Power: " << test.getPower() << endl;
 
     return 0;
 

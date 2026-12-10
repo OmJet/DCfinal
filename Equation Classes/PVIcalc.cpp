@@ -4,10 +4,10 @@
 
 using namespace std;
 
-VandIcalc::VandIcalc() {
+PVIcalculator::PVIcalculator() {
 }
 
-double VandIcalc::getCurrent(double V, double I) {
+double PVIcalculator::getCurrent(double V, double I) {
     if (V > 600) {
         Iarc = 0.8 * I;
     }
@@ -20,7 +20,12 @@ double VandIcalc::getCurrent(double V, double I) {
     return Iarc;
 }
 
-double VandIcalc::getVoltage(double Zg) {
+double PVIcalculator::getVoltage(double Zg) {
     Varc = (20 + 0.534*Zg) * pow(Iarc, 0.12);
     return Varc;
+}
+
+double PVIcalculator::getPower() {
+    Parc = Varc * Iarc;
+    return Parc;
 }
