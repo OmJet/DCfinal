@@ -18,8 +18,6 @@ int main() {
     double I;
     double Zg;
     cin >> V >> I >> Zg;
-    test.getCurrent(V, I);
-    test.getVoltage(Zg);
     cout << "Current: " << test.getCurrent(V, I) << endl;
     cout << "Voltage: " << test.getVoltage(Zg) << endl;
 
