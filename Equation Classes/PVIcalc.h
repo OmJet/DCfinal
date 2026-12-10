@@ -5,6 +5,7 @@ class PVIcalculator {
         PVIcalculator();
         double getCurrent(double V, double I);
         double getVoltage(double Zg);
+        double getPower();
     
     private:
         double Iarc = 0.0;
