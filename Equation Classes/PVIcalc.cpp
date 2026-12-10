@@ -1,4 +1,4 @@
-#include "VandIcalc.h"
+#include "PVIcalc.h"
 #include <iostream>
 #include <cmath>
 
@@ -19,6 +19,8 @@ double VandIcalc::getCurrent(double V, double I) {
     }
     return Iarc;
 }
-    double VandIcalc::getVoltage(double Zg) {
-    return (20 + 0.534*Zg) * pow(Iarc, 0.12);
+
+double VandIcalc::getVoltage(double Zg) {
+    Varc = (20 + 0.534*Zg) * pow(Iarc, 0.12);
+    return Varc;
 }
