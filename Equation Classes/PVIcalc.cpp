@@ -1,5 +1,6 @@
 #include "PVIcalc.h"
 #include <iostream>
+#include <numbers>
 #include <cmath>
 
 using namespace std;
@@ -28,4 +29,14 @@ double PVIcalculator::getVoltage(double Zg) {
 double PVIcalculator::getPower() {
     Parc = Varc * Iarc;
     return Parc;
+}
+
+double PVIcalculator::getIncidentEnergy(double t) {
+    Earc = Parc * t;
+    return Earc;
+}
+
+double PVIcalculator::getCalPerCm2(double distance) {
+    double Ex = Earc / (4 * pi * pow(distance, 2));
+    return Ex;
 }
