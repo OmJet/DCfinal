@@ -1,0 +1,31 @@
+#include "PVIcalc.h"
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+PVIcalculator::PVIcalculator() {
+}
+
+double PVIcalculator::getCurrent(double V, double I) {
+    if (V > 600) {
+        Iarc = 0.8 * I;
+    }
+    else if (V > 125) {
+        Iarc = 0.5 * I;
+    }
+    else {
+        Iarc = 0.3 * I;
+    }
+    return Iarc;
+}
+
+double PVIcalculator::getVoltage(double Zg) {
+    Varc = (20 + 0.534*Zg) * pow(Iarc, 0.12);
+    return Varc;
+}
+
+double PVIcalculator::getPower() {
+    Parc = Varc * Iarc;
+    return Parc;
+}
