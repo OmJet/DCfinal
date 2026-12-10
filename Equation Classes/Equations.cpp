@@ -21,5 +21,6 @@ int main() {
     cout << "Current: " << test.getCurrent(V, I) << endl;
     cout << "Voltage: " << test.getVoltage(Zg) << endl;
 
+    return 0;
 
 }
