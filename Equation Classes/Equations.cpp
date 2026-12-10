@@ -18,10 +18,13 @@ int main() {
     double I;
     double Zg;
     double t;
-    cin >> V >> I >> Zg >> t;
+    double d;
+    cin >> V >> I >> Zg >> t >> d;
     cout << "Current: " << test.getCurrent(V, I) << endl;
     cout << "Voltage: " << test.getVoltage(Zg) << endl;
     cout << "Power: " << test.getPower() << endl;
+    cout << "Incident Energy: " << test.getIncidentEnergy(t) << endl;
+    cout << "Cal per cm^2: " << test.getCalPerCm2(d) << endl;
 
     return 0;
 
