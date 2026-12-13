@@ -23,16 +23,18 @@ int main() {
     double d;
     int gauge;
     double initialTemp;
-    cin >> gauge >> V >> I >> initialTemp;
-   // cin >> V >> I >> Zg >> t >> d;
+    
+   cin >> V >> I >> Zg >> gauge >> initialTemp;
     cout << "Current: " << test.getCurrent(V, I) << endl;
-    /*cout << "Voltage: " << test.getVoltage(Zg) << endl;
+    cout << "Voltage: " << test.getVoltage(Zg) << endl;
     cout << "Power: " << test.getPower() << endl;
+    t = test2.getErosionTime(gauge, test.getCurrent(V, I), initialTemp);
     cout << "Incident Energy: " << test.getIncidentEnergy(t) << endl;
-    cout << "Cal per cm^2: " << test.getCalPerCm2(d) << endl;*/
+    d = 45.72;;
+    cout << "Cal per cm^2: " << test.getCalPerCm2(d) << endl;
     
 
-  cout << "Erosion Time: " << test2.getErosionTime(gauge, test.getCurrent(V, I), initialTemp) << endl;
+  cout << "Erosion Time: " << t << endl;
 
     return 0;
 
