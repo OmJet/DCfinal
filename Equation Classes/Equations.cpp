@@ -2,6 +2,7 @@
 #include <cmath>
 #include "PVIcalc.h"
 #include "Erosioncalc.h"
+#include "PPE.h"
 
 using namespace std;
 
@@ -16,6 +17,7 @@ int main() {
 */
     PVIcalculator test;
     ErosionCalculator test2;
+    PPEcalculator test3;
     double V; 
     double I;
     double Zg;
@@ -35,6 +37,10 @@ int main() {
     
 
   cout << "Erosion Time: " << t << endl;
+
+  cout << "PPE Required: " ;
+  test3.getPPE(test.getCalPerCm2(d));
+  cout << endl;
 
     return 0;
 
