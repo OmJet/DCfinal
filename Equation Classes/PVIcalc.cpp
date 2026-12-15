@@ -38,5 +38,5 @@ double PVIcalculator::getIncidentEnergy(double t) {
 
 double PVIcalculator::getCalPerCm2(double distance) {
     double Ex = Earc / (4 * pi * pow(distance, 2));
-    return Ex;
+    return Ex / 4.184;
 }
