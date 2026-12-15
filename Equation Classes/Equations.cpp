@@ -32,14 +32,13 @@ int main() {
     cout << "Power: " << test.getPower() << endl;
     t = test2.getErosionTime(gauge, test.getCurrent(V, I), initialTemp);
     cout << "Incident Energy: " << test.getIncidentEnergy(t) << endl;
-    d = 45.72;;
-    cout << "Cal per cm^2: " << test.getCalPerCm2(d) << endl;
+    cout << "Cal per cm^2: " << test.getCalPerCm2() << endl;
     
 
   cout << "Erosion Time: " << t << endl;
 
   cout << "PPE Required: " ;
-  test3.getPPE(test.getCalPerCm2(d));
+  test3.getPPE(test.getCalPerCm2());
   cout << endl;
 
     return 0;
