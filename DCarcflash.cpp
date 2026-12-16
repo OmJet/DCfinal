@@ -1,3 +1,11 @@
+/**
+* CMPSC 201 Final Project
+* DCarcflash.cpp
+* Purpose: Making a program to find out how long a DC arc flash will last
+*          and providing PPE recommendation based on the Incident Energy
+* @version 1.1 12/16/2026
+* @authors Om Jethwa, Izzy Klein, Eli Ockenhouse
+*/
 #include <iostream>
 #include <iomanip>
 #include "Erosion Class/Erosioncalc.h"
@@ -33,7 +41,7 @@ int main() {
 
     cout << endl;
 
-    cout << "This is the Voltage, Arc, and Power of the arc flash." << endl;
+    cout << "This is the Current, Voltage, and Power of the arc flash." << endl;
     cout << "Current of Arc Flash: " << PVIcalc.getCurrent(V, Ibf) << fixed << setprecision(2) <<  " Amperes" << endl;
     cout << "Volatge of Arc Flash: " << PVIcalc.getVoltage(Zg) << fixed << setprecision(2) << " Volts" <<endl;
     cout << "Power of Arc Flash: " << PVIcalc.getPower() << fixed << setprecision(2) << " Watts" << endl;
