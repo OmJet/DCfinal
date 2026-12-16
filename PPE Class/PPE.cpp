@@ -6,7 +6,7 @@ using namespace std;
 PPEcalculator::PPEcalculator() {
 }
 
-void PPEcalculator::getPPE(double incidentEnergy) {
+void PPEcalculator::getPPE(double incidentEnergy) { // Gives PPE based on incident energy of the incident
         if (incidentEnergy < 4) {
             cout << "No PPE required.";
         }

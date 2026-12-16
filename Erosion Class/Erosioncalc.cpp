@@ -4,7 +4,7 @@
 
 using namespace std;
 
-ErosionCalculator::ErosionCalculator() {
+ErosionCalculator::ErosionCalculator() { // Gets total time of the arc flash by calculating the erosion time
 }
 
 double ErosionCalculator::getErosionTime(int gauge, double current, double initialTemp) {

@@ -12,6 +12,7 @@
                 "${workspaceFolder}\\Erosion Class\\Erosioncalc.cpp",
                 "${workspaceFolder}\\PPE Class\\PPE.cpp",
                 "${workspaceFolder}\\PVI + Energy Class\\PVIcalc.cpp",
+                "${workspaceFolder}\\Validation Class\\InputValidation.cpp",
                 "-o",
                 "${workspaceFolder}\\DCarcflash.exe"
             ],
