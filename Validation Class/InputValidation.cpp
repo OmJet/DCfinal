@@ -60,7 +60,7 @@ double InputValidator::getValidVoltage() {
 }
 
 double InputValidator::getValidCurrent() {
-    return getValidDouble("Please enter the Ibf of the system (Amperes, 0 - 100000): ", 0.0, 100000.0);
+    return getValidDouble("Please enter the Ibf of the system (Amperes, 0 - 1000000): ", 0.0, 1000000.0);
 }
 
 double InputValidator::getValidGap() {
