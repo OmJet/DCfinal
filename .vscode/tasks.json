@@ -7,12 +7,17 @@
             "args": [
                 "-fdiagnostics-color=always",
                 "-g",
-                "${fileDirname}\\*.cpp", //change this line to run all files
+                "-I ${workspaceFolder}",
+                "${workspaceFolder}\\DCarcflash.cpp",
+                "${workspaceFolder}\\Erosion Class\\Erosioncalc.cpp",
+                "${workspaceFolder}\\PPE Class\\PPE.cpp",
+                "${workspaceFolder}\\PVI + Energy Class\\PVIcalc.cpp",
+                "${workspaceFolder}\\Validation Class\\InputValidation.cpp",
                 "-o",
-                "${fileDirname}\\${fileBasenameNoExtension}.exe"
+                "${workspaceFolder}\\DCarcflash.exe"
             ],
             "options": {
-                "cwd": "${fileDirname}"
+                "cwd": "${workspaceFolder}"
             },
             "problemMatcher": [
                 "$gcc"
