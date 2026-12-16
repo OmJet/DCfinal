@@ -1,8 +1,8 @@
 #include <iostream>
 #include <iomanip>
-#include "Equation Classes/PVIcalc.h"
-#include "Equation Classes/Erosioncalc.h"
-#include "Equation Classes/PPE.h"
+#include "Erosion Class/Erosioncalc.h"
+#include "PPE Class/PPE.h"
+#include "PVI + Energy Class/PVIcalc.h"
 
 using namespace std;
 
